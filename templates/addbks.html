@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body class="bg-gray-100 font-sans leading-normal tracking-normal">
+
+    <div class="bg-yellow-500 p-4 flex justify-between items-center">
+        
+            
+            
+        <a href="/retlib" class="text-black flex items-center"><i class="fas fa-arrow-left"></i></a>>
+            
+            <div class="text-white text-xl font-bold">Library Management System</div>
+        </a>
+    </div>
+
+       
+        <form action="/addbook" method="POST" class="bg-white shadow-md rounded px-8 pt-6 pb-8 mb-4">
+          
+            <div class="mb-4">
+                <label class="block text-gray-700 text-sm font-bold mb-2" for="book_name">Book Name</label>
+                <input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" type="text" id="book_name" name="book_name" required>
+            </div>
+            <div class="mb-4">
+                <label class="block text-gray-700 text-sm font-bold mb-2" for="author">Author</label>
+                <input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" type="text" id="author" name="author" required>
+            </div>
+            <select id="genre" name="genre" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"   
+            required>
+             <option value="">Select   
+            a Genre</option>
+             <option value="Fiction">Fiction</option>
+             <option value="Non-Fiction">Non-Fiction</option>
+             <option value="Sci-Fi">Sci-Fi</option>
+             <option value="Fantasy">Fantasy</option>   
+           
+             </select>
+            <div class="flex items-center justify-between">
+                <input class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline" type="submit" value="Submit">
+            </div>
+        </form>
+        
+    </div>
+</body>
+</html>

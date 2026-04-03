@@ -1,0 +1,86 @@
+<html>
+<head>
+    <title>Library</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body class="bg-gray-100">
+    <b style="color:blue">Hello        {{n}}</b>
+    <div class="flex">
+        
+        
+            <div class="flex items-center justify-center h-16 bg-yellow-500">
+                
+        </div>
+        
+        <div class="flex-1 p-6">
+            <div class="flex items-center justify-between mb-6">
+                <h1 class="text-2xl font-bold"> Library <span class="text-gray-500">Control panel</span></h1>
+                <div class="flex items-center text-gray-500">
+                    
+                </div>
+            </div>
+            <div class="grid grid-cols-3 gap-4">
+                <div class="bg-blue-500 text-white p-4 rounded shadow">
+                    <div class="flex items-center justify-between">
+                        <div>
+                           
+                            <p>Add Books</p>
+                        </div>
+                        <i class="fas fa-book fa-3x"></i>
+                    </div>
+                    <div class="mt-4">
+                        <a href="/adbk" class="text-white">More info <i class="fas fa-arrow-circle-right"></i></a>
+                    </div>
+                </div>
+                <div class="bg-green-500 text-white p-4 rounded shadow">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            
+                            <p>Return Books</p>
+                        </div>
+                        <i class="fas fa-users fa-3x"></i>
+                    </div>
+                    <div class="mt-4">
+                        <a href="/ret" class="text-white">More info <i class="fas fa-arrow-circle-right"></i></a>
+                    </div>
+                </div>
+                <div class="bg-yellow-500 text-white p-4 rounded shadow">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            
+                            <p>Issued  Books</p>
+                            <i class="fas fa-books fa-3x"></i>
+                        </div>
+                        <i class="fas fa-books fa-3x"></i>
+                    </div>
+                    <div class="mt-4">
+                        <a href="/issret" class="text-white">More info <i class="fas fa-arrow-circle-right"></i></a>
+                    </div>
+                    
+                </div>
+                <div class="bg-red-500 text-white p-4 rounded shadow">
+                    <div class="flex items-center justify-between">
+                        <div>
+                         
+                            <p>Book List</p>
+                        </div>
+                        
+                    </div>
+                    <div class="mt-4">
+                        <a href="/libsbv" class="text-white">More info <i class="fas fa-arrow-circle-right"></i></a>
+                    </div>
+                </div>
+                
+                
+                </div>
+            </div>
+            
+                
+        </div>
+        
+    </div>
+    <a href="/log">logout</a>
+    
+</body>
+</html>

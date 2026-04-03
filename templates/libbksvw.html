@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body class="bg-gray-100 font-sans leading-normal tracking-normal">
+
+    <div class="bg-yellow-500 p-4 flex justify-between items-center">
+        
+            
+            
+        <a href="/retlib" class="text-black flex items-center"><i class="fas fa-arrow-left"></i></a>>
+            
+            <div class="text-white text-xl font-bold">Library Management System</div>
+        </a>
+    </div>
+ 
+   
+<a href="/libbooks" class="inline-block bg-orange-500 text-white font-bold py-2 px-4 rounded transition duration-300 ease-in-out hover:bg-orange-600 hover:shadow-lg">
+    Load Books
+</a>
+
+    
+
+    <div class="container mx-auto mt-6 p-4 bg-white shadow-md rounded">
+        <h1 class="text-xl font-bold mb-4">Library Books</h1>
+        
+        <table class="min-w-full bg-white">
+            <thead>
+                <tr>
+                    <th class="py-2 px-4 border">Book ID</th>
+                    <th class="py-2 px-4 border">Book Name</th>
+                    <th class="py-2 px-4 border">Author</th>
+                    <th class="py-2 px-4 border">Genre</th>
+                    <th class="py-2 px-4 border">Book Issued By</th>
+                    <th class="py-2 px-4 border">Book Issue</th>
+                    <th class="py-2 px-4 border">Book Returned</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% if books %}
+                    {% for book in books %}
+                    <tr>
+                        <td class="py-2 px-4 border">{{ book['Bookid'] }}</td>
+                        <td class="py-2 px-4 border">{{ book['Bookname'] }}</td>
+                        <td class="py-2 px-4 border">{{ book['Author'] }}</td>
+                        <td class="py-2 px-4 border">{{ book['Genre'] }}</td>
+                        <td class="py-2 px-4 border">{{ book['Bookissuedby'] }}</td>
+                        <td class="py-2 px-4 border">{{ book['Bookissue'] }}</td>
+                        <td class="py-2 px-4 border">{{ book['bookreturned'] }}</td>
+                    </tr>
+                    {% endfor %}
+                {% else %}
+                    <tr>
+                        <td colspan="7" class="py-2 px-4 border text-center">No books found in the database.</td>
+                    </tr>
+                {% endif %}
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

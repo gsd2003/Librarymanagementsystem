@@ -1,0 +1,75 @@
+<html>
+ <head>
+  <title>
+ Library Management System
+  </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&amp;display=swap" rel="stylesheet"/>
+ </head>
+ <body class="bg-orange-100 font-roboto">
+  <div class="absolute">
+   <img alt="Stack of books with a blurred library background" class="w-full h-96 object-cover" height="300" src="https://storage.googleapis.com/a1aa/image/Nd3NzwJ24LowKp0IwQzaeyZJ39rhrmXd5xtOLxzMYfia0fFnA.jpg" width="120"/>
+   <div class=" inset-0 flex items-center justify-center">
+    <div class="bg-white p-8 rounded-lg shadow-lg w-96">
+     <h2 class="text-2xl font-bold mb-4">
+      Create your Library Account
+     </h2>
+     <form action="/register" method="post">
+        <div class="mb-5">
+            <label class="block text-gray-700">
+            name* :</label><br>
+            <input class="w-full px- 8 py- 8 border rounded" required="" type="text" name="name"/>
+           </div>
+      <div class="mb-5">
+       <label class="block text-gray-700">
+        Username* :</label><br>
+       <input class="w-full px- 8 py- 8 border rounded" required="" type="text" name="username"/>
+      </div>
+      <div class="mb-4">
+       <label class="block text-gray-700">
+        Password* :
+       </label>
+       <input class="w-full px- 8 py- 8 border rounded" required="" type="password" name="password"/>
+      </div>
+      <div class="mb-4">
+       <label class="block text-gray-700">
+        Confirm Password* :
+       </label>
+       <input class="w-full px- 8 py- 8 border rounded" required="" type="password" name="confirm_password"/>
+      </div>
+      <div class="mb-4">
+       <label class="block text-gray-700">
+        Gender* :
+       </label>
+       <div class="flex items-center">
+        <input class="mr-2" name="gender" required="" type="radio" value="male"/>
+        Male
+        <input class="ml-4 mr-2" name="gender" required="" type="radio" value="female"/>
+        Female
+       </div>
+      </div>
+      <div class="mb-4">
+       <label class="block text-gray-700">
+        Sign up  as :
+       </label>
+       <div class="flex items-center">
+        <input class="mr-2" name="login_as" required="" type="radio" value="librarian"/>
+        Librarian
+        <input class="ml-4 mr-2" name="login_as" required="" type="radio" value="student"/>
+        Student
+       </div>
+      </div>
+     
+      <button class="w-full bg-orange-600 text-white py- 8 rounded" type="submit" value="submit">submit
+      
+     
+      
+       
+      </button>
+     </form>
+    </div>
+   </div>
+  </div>
+ </body>
+</html>

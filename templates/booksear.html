@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body class="bg-gray-100 font-sans leading-normal tracking-normal">
+
+    <div class="bg-yellow-500 p-4 flex justify-between items-center">
+        
+            
+            
+        <a href="/stdret" class="text-black flex items-center"><i class="fas fa-arrow-left"></i></a>>
+            
+            <div class="text-white text-xl font-bold">Library Management System</div>
+        </a>
+    </div>
+ 
+
+    <form action="/boksear" method="post" class="p-4">
+        <div class="mb-4">
+            <label for="Search" class="block text-gray-700 font-semibold" style="font-family:'Times New Roman', Times, serif;">Book Search</label>
+            <input type="text" id="Search" name="Search" placeholder="Book Search" class="w-full p-2 border border-gray-300 rounded mt-1">
+            <input type="submit" value="Submit" class="mt-2 p-2 bg-yellow-500 text-white font-bold rounded cursor-pointer">
+        </div>
+    </form>
+
+    <h2 class="text-xl font-bold p-4">Results:</h2>
+    {% if serc %}
+    <div class="overflow-x-auto">
+        <table class="min-w-full bg-white border border-gray-300">
+            <thead>
+                <tr class="bg-gray-200 text-gray-600 uppercase text-sm leading-normal">
+                    <th scope="col" class="py-3 px-6 text-left">Book Name</th>
+                    <th scope="col" class="py-3 px-6 text-left">Author</th>
+                    <th scope="col" class="py-3 px-6 text-left">Genre</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for book in serc %}
+                    <tr class="border-b border-gray-200 hover:bg-gray-100">
+                        <td class="py-3 px-6 text-left">{{ book['Bookname'] }}</td>
+                        <td class="py-3 px-6 text-left">{{ book['Author'] }}</td>
+                        <td class="py-3 px-6 text-left">{{ book['Genre'] }}</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+{% else %}
+    <p class="p-4 text-gray-600">No books found.</p>
+{% endif %}
+</body>
+</html>

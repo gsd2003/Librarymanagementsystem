@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body class="bg-gray-100 font-sans leading-normal tracking-normal">
+
+    <div class="bg-yellow-500 p-4 flex justify-between items-center">
+        
+            
+            
+        <a href="/retlib" class="text-black flex items-center"><i class="fas fa-arrow-left"></i></a>>
+            
+            <div class="text-white text-xl font-bold">Library Management System</div>
+        </a>
+    </div>
+
+    <div class="container mx-auto mt-8">
+        {% block title %}
+        {% endblock %}
+        
+        {% block content %}
+        <div class="overflow-x-auto">
+            <table class="min-w-full bg-white shadow-md rounded-lg">
+                <thead class="bg-yellow-500 text-white">
+                    <tr>
+                        <th class="py-2 px-4">Book ID</th>
+                        <th class="py-2 px-4">Book Name</th>
+                        <th class="py-2 px-4">Author</th>
+                        <th class="py-2 px-4">Genre</th>
+                        <th class="py-2 px-4">Bookissuedby</th>
+                        <th class="py-2 px-4 ">Bookissue</th>
+                        <th class="py-2 px-4 text-center">Bookreturned</th>
+                       
+                    </tr>
+                </thead>
+                <tbody class="text-gray-700">
+                    {% for row in rows %}
+                    <tr class="border-b hover:bg-yellow-50">
+                        <td class="py-2 px-4 text-center">{{ row["Bookid"] }}</td>
+                        <td class="py-2 px-4 text-center">{{ row["Bookname"] }}</td>
+                        <td class="py-2 px-4 text-center">{{ row["Author"] }}</td>
+                        <td class="py-2 px-4 text-center">{{ row["Genre"] }}</td>
+                        <td class="py-2 px-4 text-center">{{ row["Bookissuedby"] }}</td>
+                        <td class="py-2 px-4 text-center">{{ row["Bookissue"] }}</td>
+                        <td class="py-2 px-4 text-center">{{ row["Bookreturned"] }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% endblock %}
+    </div>
+</body>
+</html>

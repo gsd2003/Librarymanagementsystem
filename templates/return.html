@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body class="bg-gray-100 font-sans leading-normal tracking-normal">
+
+    <div class="bg-yellow-500 p-4 flex justify-between items-center">
+        
+            
+            
+        <a href="/retlib" class="text-black flex items-center"><i class="fas fa-arrow-left"></i></a>>
+            
+            <div class="text-white text-xl font-bold">Library Management System</div>
+        </a>
+    </div>
+
+    <form action="/return" method="POST">
+        <input type="text" name="username" placeholder="Username"  class="border p-2 mr-2"><br>
+        <input type="text" name="book_id" placeholder="Book ID" required class="border p-2 mr-2"><br>
+        <button type="submit" class="bg-green-500 text-white p-2">Return Book</button>
+
+</form>
+<b style="color:red">{{message}}</b>
+<b style="color: red">{{finestat}}</b>
+</body>
+</html>

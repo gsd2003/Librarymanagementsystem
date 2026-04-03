@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body class="bg-gray-100 font-sans leading-normal tracking-normal">
+
+    <div class="bg-yellow-500 p-4 flex justify-between items-center">
+        
+            
+            
+        <a href="/retlib" class="text-black flex items-center"><i class="fas fa-arrow-left"></i></a>>
+            
+            <div class="text-white text-xl font-bold">Library Management System</div>
+        </a>
+    </div>
+
+
+  <div class="container mx-auto mt-8">
+    <div class="bg-white p-8 shadow-md rounded-lg">
+      <h2 class="text-2xl font-bold mb-4">Issue  a Book</h2>
+
+      <form action="/isre" method="POST" class="mb-4">
+        <div class="mb-3">
+          <label for="book_id">Enter Book ID:</label>
+          <input type="text" class="form-control" id="book_id" name="book_id" required placeholder="Enter Book ID">
+        </div>
+
+        <div class="mb-3">
+          <label for="issued_by">Enter Username:</label>
+          <input type="text" class="form-control" id="issued_by" name="issued_by" required placeholder="Enter Username">
+        </div>
+        <div class="mb-3">
+            <label for="issue_date">Issue Date:</label>
+            <input type="date" class="form-control" id="issue_date" name="issue_date" required placeholder="Enter issue date">
+          </div>
+        <div class="mb-3">
+            <button type="submit" class="btn btn-primary" style="background-color: #4CAF50; color: white; padding: 12px 24px; font-size: 16px; border-radius: 8px; border: none; transition: background-color 0.3s;">Issue Book</button>
+        </div>
+
+   
+      </form>
+    <b style="color:red">{{flsh}}</b>
+    </div>
+  </div>
+</body>
+</html>
+        
